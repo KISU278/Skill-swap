@@ -1,0 +1,19 @@
+[
+  {"id": "python", "name": "Python programming", "category": "Tech", "synonyms": ["python", "coding", "programming"], "basics_hours": 6, "reuse": false},
+  {"id": "guitar", "name": "Guitar", "category": "Creative", "synonyms": ["guitar", "chords", "strumming"], "basics_hours": 6, "reuse": false},
+  {"id": "stitching", "name": "Stitching and tailoring", "category": "Repair & Reuse", "synonyms": ["stitch", "sewing", "tailoring"], "basics_hours": 5, "reuse": true},
+  {"id": "bicycle_repair", "name": "Bicycle repair", "category": "Repair & Reuse", "synonyms": ["cycle repair", "bicycle", "puncture"], "basics_hours": 3, "reuse": true},
+  {"id": "spoken_english", "name": "Spoken English", "category": "Language", "synonyms": ["spoken english", "english speaking", "pronunciation"], "basics_hours": 8, "reuse": false},
+  {"id": "excel", "name": "Excel and spreadsheets", "category": "Tech", "synonyms": ["excel", "spreadsheet", "pivot"], "basics_hours": 4, "reuse": false},
+  {"id": "public_speaking", "name": "Public speaking", "category": "Life Skills", "synonyms": ["public speaking", "debate", "speak confidently", "on stage"], "basics_hours": 4, "reuse": false},
+  {"id": "canva_design", "name": "Canva and poster design", "category": "Creative", "synonyms": ["canva", "poster"], "basics_hours": 3, "reuse": false},
+  {"id": "north_indian_cooking", "name": "North Indian home cooking", "category": "Life Skills", "synonyms": ["cooking", "north indian", "parathas"], "basics_hours": 5, "reuse": false},
+  {"id": "maths_tutoring", "name": "Maths tutoring", "category": "Academics", "synonyms": ["maths", "algebra", "geometry"], "basics_hours": 8, "reuse": false},
+  {"id": "composting_gardening", "name": "Composting and gardening", "category": "Repair & Reuse", "synonyms": ["compost", "gardening", "terrace"], "basics_hours": 2, "reuse": true},
+  {"id": "chess", "name": "Chess", "category": "Creative", "synonyms": ["chess"], "basics_hours": 4, "reuse": false},
+  {"id": "stock_trading", "name": "Stock trading", "category": "Finance", "synonyms": ["stock", "trading"], "basics_hours": 4, "reuse": false},
+  {"id": "mobile_repair", "name": "Mobile phone repair", "category": "Repair & Reuse", "synonyms": ["mobile repair", "phone repair"], "basics_hours": 4, "reuse": true},
+  {"id": "drawing", "name": "Drawing and sketching", "category": "Creative", "synonyms": ["drawing", "sketch"], "basics_hours": 6, "reuse": false},
+  {"id": "basic_electrical", "name": "Basic electrical work", "category": "Repair & Reuse", "synonyms": ["wiring", "electrical"], "basics_hours": 3, "reuse": true},
+  {"id": "first_aid", "name": "First aid", "category": "Health", "synonyms": ["first aid", "cpr"], "basics_hours": 2, "reuse": false}
+]
